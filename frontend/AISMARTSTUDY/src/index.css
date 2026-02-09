@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap');
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: "Urbanist", sans-serif;
+    --color-primary: #ff9324;
+  }
+  html {
+    font-family: var(--font-display);
+  }
+
+  body {
+    background-color: #fcfcfc;
+  }
+}
